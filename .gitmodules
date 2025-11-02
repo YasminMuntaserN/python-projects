@@ -1,0 +1,3 @@
+[submodule "python-projects"]
+	path = python-projects
+	url = https://github.com/YasminMuntaserN/python-projects.git
